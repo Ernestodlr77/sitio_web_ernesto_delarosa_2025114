@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Raíces Urbanas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Raíces<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">🌿</button>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Hablemos de tu proyecto</h1>
+        <p>Cuéntanos qué espacio quieres transformar</p>
+    </header>
+
+    <section class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3> Visítanos</h3>
+                    <p>Zona 15, Ciudad de Guatemala<br>Lun-Vie: 9:00 - 18:00</p>
+                </div>
+                <div class="info-card">
+                    <h3>📞 Escríbenos</h3>
+                    <p>hola@raicesurbanas.com<br>+502 3344-5566</p>
+                </div>
+                <div class="info-card">
+                    <h3>️ Respuesta rápida</h3>
+                    <p>Respondemos en menos de 4 horas hábiles.</p>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-group">
+                    <input type="text" id="nombre" required autocomplete="name">
+                    <label for="nombre">Nombre completo</label>
+                    <span class="error-msg" id="nombreError"></span>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required autocomplete="email">
+                    <label for="email">Correo electrónico</label>
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <select id="servicio" required>
+                        <option value="" disabled selected>Selecciona un servicio</option>
+                        <option value="diseno">Diseño & Instalación</option>
+                        <option value="mantenimiento">Mantenimiento</option>
+                        <option value="talleres">Talleres</option>
+                        <option value="otro">Otro / Consulta general</option>
+                    </select>
+                    <span class="error-msg" id="servicioError"></span>
+                </div>
+                <div class="form-group">
+                    <textarea id="mensaje" rows="4" required></textarea>
+                    <label for="mensaje">Cuéntanos sobre tu espacio</label>
+                    <span class="error-msg" id="mensajeError"></span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Enviar Consulta</button>
+                <div class="form-feedback" id="formFeedback"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><h3>Raíces.</h3><p>Conectando arquitectura y naturaleza.</p></div>
+            <div class="footer-links"><h4>Navegación</h4><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></div>
+            <div class="footer-contact"><h4>Contacto</h4><p>hola@raicesurbanas.com</p><p>+502 3344-5566</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Raíces Urbanas. Proyecto académico.</p></div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Raíces Urbanas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Raíces<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html" class="active">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema"></button>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Nuestros Servicios</h1>
+        <p>Soluciones verdes adaptadas a cada necesidad</p>
+    </header>
+
+    <section class="tabs-section">
+        <div class="container">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="diseno">Diseño & Instalación</button>
+                <button class="tab-btn" data-tab="mantenimiento">Mantenimiento</button>
+                <button class="tab-btn" data-tab="talleres">Talleres</button>
+            </div>
+
+            <div class="tabs-content">
+                <div class="tab-panel active" id="diseno">
+                    <div class="service-layout">
+                        <div class="service-text">
+                            <h2>Creamos ecosistemas interiores</h2>
+                            <p>Analizamos la luz natural, circulación de aire y estilo decorativo para proponer una composición vegetal única. Incluye selección de especies, maceteros artesanales e instalación profesional.</p>
+                            <ul class="check-list">
+                                <li>Visita técnica sin costo</li>
+                                <li>Render 3D del proyecto</li>
+                                <li>Garantía de 30 días en plantas</li>
+                            </ul>
+                        </div>
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&q=80&w=600" alt="Diseño botánico">
+                            <span class="badge">Más solicitado</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="mantenimiento">
+                    <div class="service-layout reverse">
+                        <div class="service-text">
+                            <h2>Cuidado profesional continuo</h2>
+                            <p>Planes mensuales o bimestrales que incluyen riego controlado, poda formativa, control de plagas natural y reporte fotográfico del crecimiento.</p>
+                            <ul class="check-list">
+                                <li>Técnicos certificados</li>
+                                <li>Productos orgánicos</li>
+                                <li>Reportes mensuales</li>
+                            </ul>
+                        </div>
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&q=80&w=600" alt="Mantenimiento">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="talleres">
+                    <div class="service-layout">
+                        <div class="service-text">
+                            <h2>Aprende a cuidar tus plantas</h2>
+                            <p>Talleres grupales o privados sobre propagación, sustratos, identificación de carencias y creación de terrarios. Ideal para equipos de trabajo o familias.</p>
+                            <ul class="check-list">
+                                <li>Material incluido</li>
+                                <li>Grupos máx. 8 personas</li>
+                                <li>Certificado de participación</li>
+                            </ul>
+                        </div>
+                        <div class="service-image">
+                            <img src="https://www.zaragoza.unam.mx/wp-content/uploads/2024/06/taller_plantas_1.jpgs" alt="Talleres">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><h3>Raíces.</h3><p>Conectando arquitectura y naturaleza.</p></div>
+            <div class="footer-links"><h4>Navegación</h4><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></div>
+            <div class="footer-contact"><h4>Contacto</h4><p>hola@raicesurbanas.com</p><p>+502 3344-5566</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Raíces Urbanas. Proyecto académico.</p></div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
